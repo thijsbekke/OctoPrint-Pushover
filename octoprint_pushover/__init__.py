@@ -11,7 +11,6 @@ import flask
 import octoprint.plugin
 import octoprint.util
 import requests
-from flask_login import current_user
 from octoprint.util import RepeatedTimer
 from PIL import Image
 from requests.exceptions import HTTPError
